@@ -1,0 +1,15 @@
+ansible-playbook -i /home/ubuntu/inventory /home/ubuntu/First-Playbook.yml
+
+yml code - 
+
+---
+- name: Update and upgrade all system packages
+  hosts: all
+  become: yes
+
+  tasks:
+    - name: Update and upgrade packages in Ubuntu
+      apt:
+        update_cache: yes
+        upgrade: dist
+      when: ansible_os_family == "Debian"

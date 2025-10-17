@@ -1,5 +1,7 @@
+Below is the command -
 ansible-playbook -i /home/ubuntu/inventory /home/ubuntu/First-Playbook.yml
 
+Below is the code - 
 yml code - 
 
 ---
